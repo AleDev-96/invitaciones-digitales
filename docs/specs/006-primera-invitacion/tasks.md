@@ -17,5 +17,5 @@ Cada tarea se marca como hecha (`- [x]`) y lleva su propio commit.
   - Hecho cuando: el responsable cargó el SQL, la invitación se probó publicada con invitados de prueba (sí, no, regalos) y los datos de prueba se borraron.
 - [ ] **T5. Documentación y keepalive.**
   - Hecho cuando: `templates.md` marca `sage-geese` como disponible, el índice de `README.md` muestra la invitación publicada y `KEEPALIVE_UNTIL` llega a la fecha de baja.
-- [ ] **T6. Baja después del evento.**
+- [x] **T6. Baja después del evento.**
   - Hecho cuando: los dueños recibieron la lista de confirmados y regalos, la invitación está dada de baja y no quedan filas en `rsvps` ni `gift_reservations` de esta invitación.

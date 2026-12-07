@@ -5,7 +5,7 @@ description: Dar de alta una invitación nueva usando una plantilla y un estilo 
 
 # Crear una invitación
 
-**Estado:** borrador. Los pasos concretos (tablas, columnas, comandos) se completan cuando existan el esquema y la aplicación.
+**Estado:** activa. El SQL de ejemplo y los comandos concretos están en la sección 6 de [`docs/guias/puesta-en-marcha.md`](../../../docs/guias/puesta-en-marcha.md). Si no hay sitio ni base publicados, seguir antes su sección 5.
 
 ## Cuándo usarla
 

@@ -11,7 +11,7 @@ Una invitación se define con una plantilla (`template_key`) y un estilo (`theme
 
 | Tipo de evento | `template_key` | Estructura | Estado |
 |---|---|---|---|
-| Baby shower | `baby-shower` | `src/templates/baby-shower/` | En desarrollo |
+| Baby shower | `baby-shower` | `src/templates/baby-shower/` | Disponible |
 
 ## Estilos
 

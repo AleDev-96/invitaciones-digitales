@@ -1,6 +1,6 @@
 # Despliegue
 
-**Estado:** configurado con la [spec 001](../specs/001-arquitectura-base/spec.md). Sitio: `invitaciones-digitales-bhi.pages.dev`.
+**Estado:** sin publicar. El sitio `invitaciones-digitales-bhi.pages.dev` y el proyecto de Supabase se borraron al cerrar la primera invitación. Este documento describe la configuración que se usó; el paso a paso para volver a publicar está en [puesta-en-marcha.md](../guias/puesta-en-marcha.md).
 
 ## Variables de entorno
 
@@ -17,7 +17,7 @@
 
 Se publica desde GitHub con la integración de Cloudflare Pages.
 
-- **Project name:** `invitaciones-digitales`. Cloudflare le agregó `-bhi` porque el nombre estaba tomado: el sitio es `invitaciones-digitales-bhi.pages.dev`.
+- **Project name:** `invitaciones-digitales`. Cloudflare le agregó `-bhi` porque el nombre estaba tomado: el sitio era `invitaciones-digitales-bhi.pages.dev`. Un sitio nuevo puede recibir otro sufijo.
 - **Framework preset:** Vite.
 - **Build command:** `npm run build`.
 - **Build output directory:** `dist`.
@@ -49,7 +49,7 @@ Supabase puede pausar un proyecto gratuito tras 7 días de poca actividad. Para 
 - Se lanza a mano desde la pestaña Actions → keepalive → "Run workflow", y se apaga con "Disable workflow".
 - Si la consulta falla, la ejecución queda en rojo y GitHub avisa por correo.
 - En un repositorio público, GitHub desactiva las tareas programadas tras 60 días sin actividad. Se reactivan con "Enable workflow".
-- Si el proyecto igual se pausa, no pierde datos: se reactiva desde la pantalla de Supabase con "Restore project".
+- Si el proyecto igual se pausa, no pierde datos: se reactiva desde la pantalla de Supabase durante un tiempo limitado (1 año según su documentación a diciembre de 2026).
 - El plan gratuito sirve para validar el MVP y un evento chico, pero no garantiza disponibilidad. Revisar sus límites antes de usarlo en eventos pagos.
 
 ## Verificación antes de compartir una invitación
