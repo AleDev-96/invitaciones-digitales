@@ -51,13 +51,13 @@ La palabra clave de los dueños queda para la spec 005, que crea el dato.
 ## Criterios de aceptación
 
 - [x] Se ve bien en celular y en escritorio, con las ilustraciones finales y sin ninguna marcada como provisoria.
-- [ ] La invitación real carga en su URL con los textos, la fecha, la hora y la ubicación entregados.
-- [ ] "Cómo llegar" abre Google Maps en la dirección correcta en Android y en iPhone.
-- [ ] Las funcionalidades activas funcionan de punta a punta con datos de prueba: confirmar "Sí, asistiré" y "No podré ir", elegir, cambiar y quitar regalos.
-- [ ] La vista previa del link en WhatsApp muestra título, descripción e imagen sin datos personales.
-- [ ] Los datos de prueba se borraron antes de compartir el enlace.
-- [ ] `KEEPALIVE_UNTIL` llega hasta la fecha de baja y la tarea `keepalive` está activa.
-- [ ] Después del evento: se entrega a los dueños la lista de confirmados y regalos, se da de baja la invitación y se borran los datos de invitados.
+- [x] La invitación real carga en su URL con los textos, la fecha, la hora y la ubicación entregados.
+- [x] "Cómo llegar" abre Google Maps en la dirección correcta en Android y en iPhone.
+- [x] Las funcionalidades activas funcionan de punta a punta con datos de prueba: confirmar "Sí, asistiré" y "No podré ir", elegir, cambiar y quitar regalos.
+- [x] La vista previa del link en WhatsApp muestra título, descripción e imagen sin datos personales.
+- [x] Los datos de prueba se borraron antes de compartir el enlace.
+- [x] `KEEPALIVE_UNTIL` llega hasta la fecha de baja y la tarea `keepalive` está activa.
+- [x] Después del evento: se entrega a los dueños la lista de confirmados y regalos, se da de baja la invitación y se borran los datos de invitados.
 
 ## Historial de cambios
 
@@ -66,3 +66,4 @@ La palabra clave de los dueños queda para la spec 005, que crea el dato.
 - 2026-11-25: el campo del formulario dice "Nombre"; en regalos se suma el chanchito con cuenta y alias para aportar dinero (`content.gifts.fund`). Lámpara sin "con luz roja", fuera las perchas y se agregan juguetes sin límite (solo datos).
 - 2026-11-25: imagen nueva para la vista previa del link (`public/og/sage-geese-frame.jpg`, gansito en marco sobre cuadrillé) y descripción más corta (solo datos).
 - 2026-11-25: la presentación usa un marco ilustrado con moño y rosas en lugar del óvalo; el título y el nombre siguen siendo texto. Mensaje final: "¡Gracias por ser parte de este hermoso momento!" (solo datos).
+- 2026-12-09: invitación dada de baja a pedido del responsable, antes de la fecha automática. Se borraron el sitio de Cloudflare Pages y el proyecto de Supabase.

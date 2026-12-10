@@ -69,16 +69,16 @@ Privacidad y seguridad:
 
 ## Criterios de aceptación
 
-- [ ] En `/demo` se responde "Sí, asistiré" con un nombre y aparece el agradecimiento; al recargar, sigue el agradecimiento y no el formulario.
-- [ ] En otro navegador se responde "No podré ir" y aparece su agradecimiento; en la base queda guardado que no asiste.
-- [ ] Con el campo vacío aparece el mensaje que pide el nombre, y un nombre de 1 carácter o de más de 60 no se envía.
-- [ ] Un doble clic en un botón crea una sola respuesta.
-- [ ] Al borrar la respuesta desde la pantalla de Supabase y recargar, vuelve el formulario.
-- [ ] Con la fecha de cierre vencida o el cierre manual activado, se ve el mensaje de cierre y una llamada directa a la función de responder es rechazada.
-- [ ] Sin sesión y con la clave pública, no se puede leer ni listar la tabla de respuestas.
-- [ ] Una consulta en la pantalla de Supabase devuelve asistirán, no asistirán y sin respuesta de una invitación.
-- [ ] En un celular de 360 px y en escritorio, el formulario se ve completo y sin desplazamiento horizontal.
-- [ ] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
+- [x] En `/demo` se responde "Sí, asistiré" con un nombre y aparece el agradecimiento; al recargar, sigue el agradecimiento y no el formulario.
+- [x] En otro navegador se responde "No podré ir" y aparece su agradecimiento; en la base queda guardado que no asiste.
+- [x] Con el campo vacío aparece el mensaje que pide el nombre, y un nombre de 1 carácter o de más de 60 no se envía.
+- [x] Un doble clic en un botón crea una sola respuesta.
+- [x] Al borrar la respuesta desde la pantalla de Supabase y recargar, vuelve el formulario.
+- [x] Con la fecha de cierre vencida o el cierre manual activado, se ve el mensaje de cierre y una llamada directa a la función de responder es rechazada.
+- [x] Sin sesión y con la clave pública, no se puede leer ni listar la tabla de respuestas.
+- [x] Una consulta en la pantalla de Supabase devuelve asistirán, no asistirán y sin respuesta de una invitación.
+- [x] En un celular de 360 px y en escritorio, el formulario se ve completo y sin desplazamiento horizontal.
+- [x] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
 
 ## Preguntas abiertas
 

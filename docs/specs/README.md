@@ -58,6 +58,6 @@ La hoja de ruta de las specs del primer desarrollo está en [INDEX.md](INDEX.md)
 | 003 | [Confirmación de asistencia](003-confirmacion-asistencia/spec.md) | Larga | Implementada | |
 | 004 | [Lista de regalos con reserva](004-lista-regalos/spec.md) | Larga | Implementada | |
 | 005 | [Pantalla de los dueños del evento](005-pantalla-papis/spec.md) | Larga | Implementada | |
-| 006 | [Primera invitación: baby shower](006-primera-invitacion/spec.md) | Invitación | Implementada | Publicada |
+| 006 | [Primera invitación: baby shower](006-primera-invitacion/spec.md) | Invitación | Implementada | Dada de baja |
 
 La columna "Invitación" aplica solo a specs de invitación: borrador, publicada o dada de baja.

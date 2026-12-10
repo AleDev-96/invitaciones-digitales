@@ -5,7 +5,7 @@ description: Agregar un estilo nuevo a una plantilla existente, o una plantilla 
 
 # Crear un estilo o una plantilla
 
-**Estado:** borrador. Se completa con nombres de archivos y comandos reales cuando exista la primera plantilla (`baby-shower` con el estilo `sage-geese`), que sirve de modelo.
+**Estado:** activa. La plantilla `baby-shower` con el estilo `sage-geese` sirve de modelo; los archivos concretos que se tocan están en la sección 7 de [`docs/guias/puesta-en-marcha.md`](../../../docs/guias/puesta-en-marcha.md).
 
 ## Cuándo usarla
 

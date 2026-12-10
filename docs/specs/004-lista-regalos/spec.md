@@ -78,19 +78,19 @@ Privacidad y seguridad:
 
 ## Criterios de aceptación
 
-- [ ] En `/demo` la sección "Regalos" muestra su texto y el botón, y el botón abre `/demo/regalos`; "Volver a la invitación" vuelve a `/demo`.
-- [ ] Cada regalo de la `demo` muestra su nombre y, si tiene, su descripción, en el orden cargado.
-- [ ] Sin respuesta en el navegador no hay botones de elegir y aparece el aviso para confirmar; con "No podré ir" aparece el aviso de avisar a los dueños.
-- [ ] Con "Sí, asistiré" se elige un regalo, queda como "Tu regalo" y al recargar sigue marcado; "Quitar mi elección" lo libera.
-- [ ] Un regalo que se puede elegir 1 vez, elegido desde dos navegadores a la vez, queda reservado para uno solo y el otro ve el mensaje de RF-11.
-- [ ] Un doble clic en "Elegir este regalo" crea una sola reserva.
-- [ ] Con 3 regalos elegidos no se puede elegir un cuarto, ni desde la pantalla ni con una llamada directa a la función; al quitar uno, se puede elegir otro.
-- [ ] Con las confirmaciones cerradas y antes del cierre de regalos, se puede elegir; pasado el cierre (cargado, o las 00:00 del día del evento si no hay fecha), la lista se ve sin botones y una llamada directa a la función de elegir es rechazada.
-- [ ] Una llamada directa a la función de elegir con un código sin respuesta, con una respuesta "No podré ir", o con un regalo de otra invitación es rechazada.
-- [ ] Sin sesión y con la clave pública no se puede leer ni listar la tabla de reservas ni ver nombres.
-- [ ] Al borrar la respuesta desde la pantalla de Supabase, sus reservas desaparecen y el regalo vuelve a estar disponible.
-- [ ] En un celular de 360 px y en escritorio, la lista se ve completa y sin desplazamiento horizontal.
-- [ ] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
+- [x] En `/demo` la sección "Regalos" muestra su texto y el botón, y el botón abre `/demo/regalos`; "Volver a la invitación" vuelve a `/demo`.
+- [x] Cada regalo de la `demo` muestra su nombre y, si tiene, su descripción, en el orden cargado.
+- [x] Sin respuesta en el navegador no hay botones de elegir y aparece el aviso para confirmar; con "No podré ir" aparece el aviso de avisar a los dueños.
+- [x] Con "Sí, asistiré" se elige un regalo, queda como "Tu regalo" y al recargar sigue marcado; "Quitar mi elección" lo libera.
+- [x] Un regalo que se puede elegir 1 vez, elegido desde dos navegadores a la vez, queda reservado para uno solo y el otro ve el mensaje de RF-11.
+- [x] Un doble clic en "Elegir este regalo" crea una sola reserva.
+- [x] Con 3 regalos elegidos no se puede elegir un cuarto, ni desde la pantalla ni con una llamada directa a la función; al quitar uno, se puede elegir otro.
+- [x] Con las confirmaciones cerradas y antes del cierre de regalos, se puede elegir; pasado el cierre (cargado, o las 00:00 del día del evento si no hay fecha), la lista se ve sin botones y una llamada directa a la función de elegir es rechazada.
+- [x] Una llamada directa a la función de elegir con un código sin respuesta, con una respuesta "No podré ir", o con un regalo de otra invitación es rechazada.
+- [x] Sin sesión y con la clave pública no se puede leer ni listar la tabla de reservas ni ver nombres.
+- [x] Al borrar la respuesta desde la pantalla de Supabase, sus reservas desaparecen y el regalo vuelve a estar disponible.
+- [x] En un celular de 360 px y en escritorio, la lista se ve completa y sin desplazamiento horizontal.
+- [x] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
 
 ## Preguntas abiertas
 
