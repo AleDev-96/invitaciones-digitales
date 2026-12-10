@@ -88,7 +88,7 @@ El orden importa: primero la base, después el sitio, al final el keepalive. Los
    | 5 | `20261125000000_owners.sql` | Pantalla de los dueños y palabra clave |
 
    Si después se agregaron migraciones, van a continuación, siempre por orden de nombre.
-3. Opcional: pegar `supabase/seed.sql` para tener invitaciones inventadas de prueba (`demo`, `demo-cerrada`, `demo-borrador`, `demo-baja`, `demo-error`). Conviene borrarlas antes de compartir una invitación real: `delete from public.invitations where slug like 'demo%';`.
+3. Opcional: pegar `supabase/seed.sql` para tener invitaciones inventadas de prueba (`demo`, `demo-cerrada`, `demo-borrador`, `demo-baja`, `demo-error`). Conviene borrarlas antes de compartir una invitación real: `delete from public.invitations where slug in ('demo', 'demo-cerrada', 'demo-borrador', 'demo-baja', 'demo-error');`. Se nombran una por una para no borrar una invitación real cuyo slug empiece con `demo`.
 4. Copiar de la configuración del proyecto la **URL** (`https://xxxx.supabase.co`) y la **clave pública** (empieza con `sb_publishable_`). Son los dos valores que usan la aplicación, Cloudflare y el keepalive.
 5. Comprobar: en el SQL Editor, `select public.get_invitation('demo');` devuelve los datos de la demo si se cargó el seed.
 
@@ -176,10 +176,10 @@ Otra invitación de baby shower con el estilo `sage-geese` **no necesita código
    ```
 
    Los campos de `content` que entiende cada plantilla están en [templates.md](../product/templates.md). Los que faltan no se muestran.
-3. Cargar la palabra clave de los dueños: `select public.set_owner_key('mi-evento', 'palabra clave');`. Se les pasa por un canal privado.
+3. Cargar la palabra clave de los dueños: `select public.set_owner_key('mi-evento', '<palabra clave>');`, reemplazando `<palabra clave>` por una propia de esta invitación (no copiar la del ejemplo ni la de la demo). Se les pasa por un canal privado.
 4. Probarla. Un borrador no se ve desde la web: para revisarla hay que pasarla a `published` con un slug que todavía no se haya compartido, o probar en una base local.
 5. Probar con invitados de prueba (confirmar, elegir y quitar regalos), borrar esas pruebas y publicar: `update public.invitations set status = 'published' where slug = 'mi-evento';`.
-6. Actualizar `KEEPALIVE_UNTIL` a la fecha de baja y anotar la invitación en el índice de [docs/specs/README.md](../specs/README.md).
+6. Actualizar `KEEPALIVE_UNTIL` a la fecha de baja de esta invitación solo si es posterior al valor actual (si no, otra invitación publicada se quedaría sin keepalive) y anotar la invitación en el índice de [docs/specs/README.md](../specs/README.md).
 
 Qué se puede cambiar solo con datos: textos, fecha y horario, ubicación, regalos y sus cupos, regalos por persona, fechas de cierre, funcionalidades activas, aporte en dinero y la vista previa del link.
 
@@ -277,7 +277,7 @@ Se hace después del evento. Desde la fecha de baja (`takedown_on`, 7 días desp
 
 ### Apagar todo
 
-Si no quedan invitaciones publicadas y el proyecto se va a dejar quieto:
+Si el proyecto se va a dejar quieto. Borrar el proyecto de Supabase borra **todas** las invitaciones, incluidos los borradores de otros eventos: antes, comprobar con `select slug, status from public.invitations;` que no quede ninguna que haga falta, o guardar sus datos fuera del repositorio.
 
 1. **GitHub:** Actions → `keepalive` → "Disable workflow".
 2. **Cloudflare:** "Workers & Pages" → el proyecto → Settings → "Delete project". Borra el sitio y todos sus despliegues.
