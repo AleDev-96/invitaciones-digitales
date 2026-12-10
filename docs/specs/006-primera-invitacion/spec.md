@@ -51,12 +51,12 @@ La palabra clave de los dueños queda para la spec 005, que crea el dato.
 ## Criterios de aceptación
 
 - [x] Se ve bien en celular y en escritorio, con las ilustraciones finales y sin ninguna marcada como provisoria.
-- [ ] La invitación real carga en su URL con los textos, la fecha, la hora y la ubicación entregados.
-- [ ] "Cómo llegar" abre Google Maps en la dirección correcta en Android y en iPhone.
-- [ ] Las funcionalidades activas funcionan de punta a punta con datos de prueba: confirmar "Sí, asistiré" y "No podré ir", elegir, cambiar y quitar regalos.
-- [ ] La vista previa del link en WhatsApp muestra título, descripción e imagen sin datos personales.
-- [ ] Los datos de prueba se borraron antes de compartir el enlace.
-- [ ] `KEEPALIVE_UNTIL` llega hasta la fecha de baja y la tarea `keepalive` está activa.
+- [x] La invitación real carga en su URL con los textos, la fecha, la hora y la ubicación entregados.
+- [x] "Cómo llegar" abre Google Maps en la dirección correcta en Android y en iPhone.
+- [x] Las funcionalidades activas funcionan de punta a punta con datos de prueba: confirmar "Sí, asistiré" y "No podré ir", elegir, cambiar y quitar regalos.
+- [x] La vista previa del link en WhatsApp muestra título, descripción e imagen sin datos personales.
+- [x] Los datos de prueba se borraron antes de compartir el enlace.
+- [x] `KEEPALIVE_UNTIL` llega hasta la fecha de baja y la tarea `keepalive` está activa.
 - [x] Después del evento: se entrega a los dueños la lista de confirmados y regalos, se da de baja la invitación y se borran los datos de invitados.
 
 ## Historial de cambios

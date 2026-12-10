@@ -79,19 +79,19 @@ Corregir y agregar confirmaciones:
 
 ## Criterios de aceptación
 
-- [ ] `/demo/papis` pide la palabra clave; con la correcta, escrita en mayúsculas o con espacios al final, muestra el panel. `/demo-borrador/papis` y `/demo-baja/papis` muestran lo mismo que `/<slug>`.
-- [ ] Con una palabra clave incorrecta aparece el mensaje de RF-5; al quinto intento fallido queda bloqueada 15 minutos, también con la correcta, desde la pantalla y con una llamada directa a la función.
-- [ ] Al cerrar la pestaña o tocar "Salir" vuelve a pedir la palabra clave.
-- [ ] Con la `demo` (esperados cargados), los contadores coinciden con las respuestas guardadas; al superar los esperados aparece el aviso de colado.
-- [ ] Al tocar cada contador se ven los nombres de ese grupo; al borrar una confirmación desaparece, bajan los contadores, sus regalos vuelven a estar disponibles en `/demo/regalos` y ese navegador vuelve a ver el formulario.
-- [ ] "Editar" cambia el nombre de "Meli y Tomi" a "Meli" y "Agregar invitado" suma a "Tomi": los contadores suben en uno y ambos nombres aparecen en su grupo. Pasar a "No asistirá" a alguien con regalos, tras aceptar el aviso, los libera.
-- [ ] Cada regalo muestra "n de m" y los nombres; "Quitar" libera la elección con la lista cerrada; "Anotar a mano" guarda el nombre con "(anotado a mano)" y la lista pública lo cuenta.
-- [ ] Anotar a mano en un regalo sin lugar, desde la pantalla o con una llamada directa, es rechazado.
-- [ ] "Cerrar confirmaciones" hace que `/demo` muestre el mensaje de cierre; "Reabrir confirmaciones" vuelve a mostrar el formulario.
-- [ ] Sin la palabra clave, o con la de otra invitación, las funciones de los dueños no devuelven nombres ni hacen cambios; la tabla de invitaciones no deja leer la huella con la clave pública.
-- [ ] Las funciones públicas de las specs 003 y 004 siguen pasando sus comprobaciones.
-- [ ] En un celular de 360 px y en escritorio, el panel se ve completo y sin desplazamiento horizontal.
-- [ ] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
+- [x] `/demo/papis` pide la palabra clave; con la correcta, escrita en mayúsculas o con espacios al final, muestra el panel. `/demo-borrador/papis` y `/demo-baja/papis` muestran lo mismo que `/<slug>`.
+- [x] Con una palabra clave incorrecta aparece el mensaje de RF-5; al quinto intento fallido queda bloqueada 15 minutos, también con la correcta, desde la pantalla y con una llamada directa a la función.
+- [x] Al cerrar la pestaña o tocar "Salir" vuelve a pedir la palabra clave.
+- [x] Con la `demo` (esperados cargados), los contadores coinciden con las respuestas guardadas; al superar los esperados aparece el aviso de colado.
+- [x] Al tocar cada contador se ven los nombres de ese grupo; al borrar una confirmación desaparece, bajan los contadores, sus regalos vuelven a estar disponibles en `/demo/regalos` y ese navegador vuelve a ver el formulario.
+- [x] "Editar" cambia el nombre de "Meli y Tomi" a "Meli" y "Agregar invitado" suma a "Tomi": los contadores suben en uno y ambos nombres aparecen en su grupo. Pasar a "No asistirá" a alguien con regalos, tras aceptar el aviso, los libera.
+- [x] Cada regalo muestra "n de m" y los nombres; "Quitar" libera la elección con la lista cerrada; "Anotar a mano" guarda el nombre con "(anotado a mano)" y la lista pública lo cuenta.
+- [x] Anotar a mano en un regalo sin lugar, desde la pantalla o con una llamada directa, es rechazado.
+- [x] "Cerrar confirmaciones" hace que `/demo` muestre el mensaje de cierre; "Reabrir confirmaciones" vuelve a mostrar el formulario.
+- [x] Sin la palabra clave, o con la de otra invitación, las funciones de los dueños no devuelven nombres ni hacen cambios; la tabla de invitaciones no deja leer la huella con la clave pública.
+- [x] Las funciones públicas de las specs 003 y 004 siguen pasando sus comprobaciones.
+- [x] En un celular de 360 px y en escritorio, el panel se ve completo y sin desplazamiento horizontal.
+- [x] `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm test` y `npm run build` pasan.
 
 ## Preguntas abiertas
 

@@ -74,15 +74,15 @@ Regalos y confirmación (lugar reservado):
 
 ## Criterios de aceptación
 
-- [ ] `/demo` muestra la portada y, al tocar el sobre, la animación y la presentación, en un celular y en escritorio.
-- [ ] Al recargar `/demo` en el mismo navegador ya no aparece el sobre; en otra invitación u otro navegador, sí.
-- [ ] Con "reducir movimiento" activado, el sobre abre sin animación.
-- [ ] Las secciones aparecen en el orden de RF-6 y una funcionalidad desactivada en los datos hace desaparecer su sección.
-- [ ] La cuenta regresiva de una invitación con fecha pasada muestra "¡Llegó el día!" y ningún número negativo.
-- [ ] "Cómo llegar" abre Google Maps en la ubicación correcta desde un Android y desde un iPhone.
-- [ ] A 360 px no hay desplazamiento horizontal.
-- [ ] Ningún componente contiene códigos HEX ni textos del evento escritos a mano.
-- [ ] `npm run build`, el lint y los tests pasan.
+- [x] `/demo` muestra la portada y, al tocar el sobre, la animación y la presentación, en un celular y en escritorio.
+- [x] Al recargar `/demo` en el mismo navegador ya no aparece el sobre; en otra invitación u otro navegador, sí.
+- [x] Con "reducir movimiento" activado, el sobre abre sin animación.
+- [x] Las secciones aparecen en el orden de RF-6 y una funcionalidad desactivada en los datos hace desaparecer su sección.
+- [x] La cuenta regresiva de una invitación con fecha pasada muestra "¡Llegó el día!" y ningún número negativo.
+- [x] "Cómo llegar" abre Google Maps en la ubicación correcta desde un Android y desde un iPhone.
+- [x] A 360 px no hay desplazamiento horizontal.
+- [x] Ningún componente contiene códigos HEX ni textos del evento escritos a mano.
+- [x] `npm run build`, el lint y los tests pasan.
 
 ## Preguntas abiertas
 
