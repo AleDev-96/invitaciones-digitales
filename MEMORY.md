@@ -2,9 +2,9 @@
 
 Memoria del proyecto entre sesiones. Máximo unas 50 líneas: resumir o eliminar lo que ya no aporte.
 
-## Estado actual — v0.1, proyecto cerrado
+## Estado actual — v0.1, proyecto inactivo
 
-**Cerrado el 2026-12-07:** la primera invitación (spec 006) salió bien y se dio de baja. Se borraron el sitio de Cloudflare Pages (`invitaciones-digitales-bhi.pages.dev`) y el proyecto de Supabase, y se apagó la tarea `keepalive`. No hay nada publicado. Para retomar: `docs/guias/puesta-en-marcha.md`.
+**Inactivo desde el 2026-12-09:** la primera invitación (spec 006) salió bien y se dio de baja. Se borraron el sitio de Cloudflare Pages (`invitaciones-digitales-bhi.pages.dev`) y el proyecto de Supabase, y se apagó la tarea `keepalive`. No hay nada publicado. Para retomar: `docs/guias/puesta-en-marcha.md`.
 
 Spec 001 (arquitectura base) implementada: aplicación React con rutas `/<slug>`, tabla `invitations` con acceso por funciones, vista previa del link y keepalive. Spec 002 (plantilla `baby-shower` + estilo `sage-geese`) implementada; ilustraciones finales con la 006. Spec 003 (confirmación de asistencia, tabla `rsvps`) implementada. Spec 004 (lista de regalos en `/<slug>/regalos`, tablas `gifts` y `gift_reservations`) implementada. Spec 006 (primera invitación) implementada y dada de baja. Spec 005 (pantalla de los dueños en `/<slug>/papis`, palabra clave por invitación) implementada.
 

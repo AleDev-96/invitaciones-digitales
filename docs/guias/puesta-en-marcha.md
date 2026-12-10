@@ -6,7 +6,7 @@ No reemplaza al resto de la documentación: la ordena y enlaza el detalle.
 
 ## 1. En qué estado quedó
 
-- El proyecto quedó **cerrado**: no hay sitio publicado ni base de datos. Se dieron de baja a propósito después de la primera invitación (un baby shower, spec 006), que salió bien.
+- El proyecto quedó **inactivo** desde el 2026-12-09: no hay sitio publicado ni base de datos, y la tarea `keepalive` está apagada. Se dieron de baja a propósito después de la primera invitación (un baby shower, spec 006), que salió bien.
 - En el repositorio queda todo lo necesario para volver a levantarlo: la aplicación, la estructura de la base (`supabase/migrations/`), una plantilla (`baby-shower`) con un estilo (`sage-geese`) y la documentación.
 - No quedan datos de personas ni credenciales. Los datos de cada invitación viven solo en Supabase y se borran al cerrar el evento.
 - El sitio viejo (`invitaciones-digitales-bhi.pages.dev`) y el proyecto viejo de Supabase ya no existen. Al volver a publicar, la dirección del sitio, la URL de la base y la clave pública serán nuevas.

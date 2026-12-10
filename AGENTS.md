@@ -16,7 +16,7 @@ Proyecto para generar invitaciones digitales: cada invitación es una página we
 
 Está construida la base de la [spec 001](docs/specs/001-arquitectura-base/spec.md): rutas `/` y `/<slug>`, tabla `invitations`, registro de plantillas y estilos, vista previa del link y tarea keepalive. También están la plantilla `baby-shower` con el estilo `sage-geese` (spec 002) la confirmación de asistencia (spec 003, tabla `rsvps`) y la lista de regalos (spec 004, ruta `/<slug>/regalos`, tablas `gifts` y `gift_reservations`). La pantalla de los dueños está en `/<slug>/papis` (spec 005), con palabra clave por invitación.
 
-El proyecto está **cerrado**: la primera invitación (spec 006) ya se dio de baja y no hay sitio publicado ni base de datos. Para volver a levantarlo, seguir [docs/guias/puesta-en-marcha.md](docs/guias/puesta-en-marcha.md). No asumir que un archivo existe sin comprobarlo.
+El proyecto está **inactivo** desde el 2026-12-09: la primera invitación (spec 006) ya se dio de baja, no hay sitio publicado ni base de datos y la tarea `keepalive` está apagada. Para volver a levantarlo, seguir [docs/guias/puesta-en-marcha.md](docs/guias/puesta-en-marcha.md). No asumir que un archivo existe sin comprobarlo.
 
 ## Stack y estructura
 

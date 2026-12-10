@@ -1,6 +1,6 @@
 # Despliegue
 
-**Estado:** sin publicar. El sitio `invitaciones-digitales-bhi.pages.dev` y el proyecto de Supabase se borraron al cerrar la primera invitación. Este documento describe la configuración que se usó; el paso a paso para volver a publicar está en [puesta-en-marcha.md](../guias/puesta-en-marcha.md).
+**Estado:** inactivo desde el 2026-12-09. El sitio `invitaciones-digitales-bhi.pages.dev` y el proyecto de Supabase se borraron al cerrar la primera invitación, y la tarea `keepalive` está apagada. Este documento describe la configuración que se usó; el paso a paso para volver a publicar está en [puesta-en-marcha.md](../guias/puesta-en-marcha.md).
 
 ## Variables de entorno
 

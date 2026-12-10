@@ -4,7 +4,7 @@ Aplicación web para crear y publicar invitaciones digitales personalizadas para
 
 La idea central es mantener **un solo repositorio y una sola aplicación reutilizable**. Cada invitación tendrá sus propios datos, diseño y enlace público.
 
-> **Estado:** proyecto cerrado después de la primera invitación. No hay sitio publicado ni base de datos. Para retomarlo, empezar por [docs/guias/puesta-en-marcha.md](docs/guias/puesta-en-marcha.md).
+> **Estado:** proyecto inactivo desde el 2026-12-09, después de la primera invitación. No hay sitio publicado ni base de datos. Para retomarlo, empezar por [docs/guias/puesta-en-marcha.md](docs/guias/puesta-en-marcha.md).
 
 ---
 
